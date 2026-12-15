@@ -1,0 +1,156 @@
+<!-- Shift + 1 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table, tr, td {
+            border: 1px solid;
+        }
+    </style>
+</head>
+
+<body>
+<!-- HEADING STYLE & FORMATTING -->
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+    <h4>Heading 4</h4>
+    <h5>Heading 4</h5>
+    <h6>Heading 6</h6>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit similique ex eligendi sit dignissimos architecto reprehenderit magnam fugiat! Ad sunt rem odit voluptate. Ducimus, voluptatum tempore quos quaerat quisquam praesentium.</p>
+    <br />
+    <p>Lorem ispum dolor sit amet 2.0</p>
+
+    <b>Bold</b>
+    <i>Italics</i>
+    <u>Underlined</u>
+    <mark>Highlight</mark>
+    <del>Strikethrough</del>
+
+<!-- 
+    LIST:
+    Ordered List <ol>
+    Unordered List <ul>
+-->
+    <ol>
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+    </ol>
+
+    <ul>
+        <li>Cid</li>
+        <li>Clive</li>
+        <li>Jill</li>
+    </ul>
+
+<!-- TABLE (ROWS & COLUMNS) -->
+<div>
+<table>
+    <thead>
+        <th>No.</th>
+        <th>Name</th>
+        <th>Address</th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Cid</td>
+            <td>Hideaway</td>
+        </tr>
+                <tr>
+            <td>2</td>
+            <td>Clive</td>
+            <td>Rosaria</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Jill</td>
+            <td rowspan="3">Northern Regions</td>
+        </tr>
+        <tr>
+            <td rowspan="2">4</td>
+            <td>Gav</td>
+        </tr>
+        <tr>
+            <td>Otto</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td colspan="2">Barnabas</td>
+        </tr>
+    </tbody>
+</table></div>
+
+<!-- IMAGES & CAPTION -->
+ <a href="https://www.google.com/" target="_blank">Go to Google (new tab)</a>
+
+    <!-- Figure -> contents (img & caption) -->
+ <figure>
+ <img
+    src="https://horizonlinepics.com/images/2026/08/07/1000053313.jpg"
+    width="100px"
+    height=100%
+    alt="Driver from hit movie Drive (2011)"
+ />
+<figcaption>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus doloremque vel voluptatibus blanditiis, necessitatibus cupiditate, laudantium nobis illum suscipit, id officia aperiam exercitationem eum corrupti! Eaque eos incidunt consectetur! Laudantium!
+</figcaption>
+</figure>
+
+    <!-- "./" is to find files in the same folder -->
+<img
+    src="./1000053313.jpg"
+    width="550px"
+    height="440px"
+    alt="Another Driver pic"
+/>
+
+
+<!-- FORM -->
+<form method="post">
+    <input type="text" placeholder="Username"><br>
+    <input type="password" placeholder="password"><br>
+    <input type="email" placeholder="email"><br>
+    <input type="date" placeholder="birthday"><br>
+    <input type="file" placeholder="upload photo"><br>
+    <input type="checkbox">Male <input type="checkbox">Female<br>
+    <input type="radio">Graduate <input type="radio">Failed<br>
+
+    <select>
+        <option>Province</option>
+        <option>Jawa Timur</option>
+        <option>Jawa Tengah</option>
+        <option>Jawa Barat</option>
+    </select>
+
+    <fieldset>
+        <legend>Preferences</legend>
+        <label>City</label>
+        <select>
+            <option>Bintaro</option>
+            <option>Bogor</option>
+            <option>Tangsel</option>
+        </select><br>
+        <label>Realm</label>
+        <select>
+            <option>Storm</option>
+            <option>Ash</option>
+            <option>Twinside</option>
+        </select>
+    </fieldset>
+
+    <button type="button">Submit</button>
+
+</form>
+
+
+
+
+</body>
+</html>

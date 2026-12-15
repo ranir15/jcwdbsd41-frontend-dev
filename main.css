@@ -1,0 +1,39 @@
+div{
+    width: 100px;
+    height: 100px;
+    border: 1px solid salmon;
+}
+
+#box-02{
+    /* margin: 10px 0px 0px 2px;
+        read from clockwise from top */
+
+    margin: 10px 25px;
+        /* top-right & bottom-left */
+
+    /* margin: 25px;
+    ALL margins the same */
+
+    padding-top: 10px;
+    padding-left: 30px;
+}
+
+
+/* EM & REM */
+html{
+    font-size: 24px;
+}
+#wrapper{
+    font-size: 72px;
+}
+#wrapper > h1{
+    font-size: 1em;
+    margin-left: 2em;
+}
+#container > p{
+    font-size: 2rem;
+}
+/*
+- font size is auto 16px if not declared
+- if below element is also em, it'll multiple by the topmost element
+*/
