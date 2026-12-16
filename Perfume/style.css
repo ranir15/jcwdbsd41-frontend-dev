@@ -1,0 +1,155 @@
+body{
+    background-color: #F2EAE2;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    color: #6C7289;
+
+}
+
+.card{
+    margin: 0 auto;
+    width: 100%;
+    max-width: 343px;
+    height: 611px;
+    top: 28px;
+    left: 16px;
+}
+
+.perfume-photo > img {
+    border-radius: 10px 10px 0px 0px;
+    width: 100%;
+    height: 100%;
+    max-width: 343px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.rectangle {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 343px;
+    height: 380px;
+    top: 28px;
+    left: 16px;
+    border-radius: 0px 0px 10px 10px;
+    margin-top: -10px;
+}
+
+.all-text{
+    padding: 25px;
+}
+
+.top-text{
+    padding-bottom: 10px;
+}
+.overline {
+    text-transform: uppercase;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 5px;
+}
+
+.display {
+    font-family: 'Fraunces';
+    color: #1C232B;
+    text-transform: capitalize;
+    font-style: bold;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 32px;
+    letter-spacing: 0px;
+}
+
+.price{
+    padding-top: 10px;
+    position: relative;
+}
+
+.final-price-style {
+    font-family: Fraunces;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+    text-box-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #3D8168;
+}
+
+.discount {
+    font-weight: 500;
+    font-size: 13px;
+    text-decoration: line-through;
+    text-box-trim: NONE;
+    line-height: 23px;
+    letter-spacing: 0px;
+    position: absolute;
+    padding-left: 15px;
+    top: 15px;
+
+}
+
+.submit{
+    margin-top: 20px;
+}
+.button-design{
+    width: 295px;
+    height:48px;
+    background-color: #3D8168;
+    color: #ffffff;
+    font-family: Montserrat;
+    font-style: bold;
+    font-weight: 700;
+    border-radius: 10px;
+    border-style: none;
+}
+
+
+@media screen and (min-width: 769px) {
+    .card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 50px;
+        position: relative;  
+    }
+
+    .rectangle {
+        border-radius: 0px 10px 10px 0px;
+        height: 450px;
+        width: 300px;
+        position: absolute;
+        top: 49px;
+    }
+
+    .perfume-photo > img {
+        border-radius: 10px 0px 0px 10px;
+        width: 100%;
+        height: 100%;
+        max-height: 450px;
+        max-width: 300px;
+        object-fit: cover;
+        object-position: center;
+        position: absolute;
+        right: 390px;
+        top: 39px;
+    }
+
+    .all-text{
+        padding-right: 50px;
+    }
+    .all-text > div {
+        padding-bottom: 10px;
+    }
+
+    .button-design{
+        width: 236px;
+        height: 48px;
+        border-radius: 8px;
+    }
+}
